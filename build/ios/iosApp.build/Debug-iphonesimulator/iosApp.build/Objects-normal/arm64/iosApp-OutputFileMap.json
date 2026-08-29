@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/iosApp-primary.dia",
+    "emit-module-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/iosApp-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/iosApp-primary-emit-module.dia",
+    "pch" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/iosApp-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/iosApp-primary.swiftdeps"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/iosApp/iosApp/ContentView.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/iosApp/iosApp/PostikApp.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/PostikApp.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/PostikApp.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/PostikApp.dia",
+    "index-unit-output-path" : "/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/PostikApp.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/PostikApp.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/PostikApp.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/PostikApp.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/build/ios/iosApp.build/Debug-iphonesimulator/iosApp.build/Objects-normal/arm64/PostikApp~partial.swiftmodule"
+  }
+}

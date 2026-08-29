@@ -1,0 +1,8 @@
+com.postik.app.androidApp-pngs-0 /Users/jigarshethia/Documents/Postik/postik-app/androidApp/build/generated/res/pngs/debug
+com.postik.app.androidApp-resValues-1 /Users/jigarshethia/Documents/Postik/postik-app/androidApp/build/generated/res/resValues/debug
+com.postik.app.androidApp-packageDebugResources-2 /Users/jigarshethia/Documents/Postik/postik-app/androidApp/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.postik.app.androidApp-packageDebugResources-3 /Users/jigarshethia/Documents/Postik/postik-app/androidApp/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.postik.app.androidApp-debug-4 /Users/jigarshethia/Documents/Postik/postik-app/androidApp/build/intermediates/merged_res/debug/mergeDebugResources
+com.postik.app.androidApp-debug-5 /Users/jigarshethia/Documents/Postik/postik-app/androidApp/src/debug/res
+com.postik.app.androidApp-main-6 /Users/jigarshethia/Documents/Postik/postik-app/androidApp/src/main/res
+com.postik.app.androidApp-debug-7 /Users/jigarshethia/Documents/Postik/postik-app/shared/build/intermediates/packaged_res/debug/packageDebugResources

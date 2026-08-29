@@ -1,0 +1,9 @@
+com.postik.shared-pngs-0 /Users/jigarshethia/Documents/Postik/shared/build/generated/res/pngs/release
+com.postik.shared-resValues-1 /Users/jigarshethia/Documents/Postik/shared/build/generated/res/resValues/release
+com.postik.shared-mergeReleaseResources-2 /Users/jigarshethia/Documents/Postik/shared/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.postik.shared-mergeReleaseResources-3 /Users/jigarshethia/Documents/Postik/shared/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.postik.shared-release-4 /Users/jigarshethia/Documents/Postik/shared/build/intermediates/merged_res/release/mergeReleaseResources
+com.postik.shared-androidMain-5 /Users/jigarshethia/Documents/Postik/shared/src/androidMain/res
+com.postik.shared-androidRelease-6 /Users/jigarshethia/Documents/Postik/shared/src/androidRelease/res
+com.postik.shared-main-7 /Users/jigarshethia/Documents/Postik/shared/src/main/res
+com.postik.shared-release-8 /Users/jigarshethia/Documents/Postik/shared/src/release/res
