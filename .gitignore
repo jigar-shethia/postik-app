@@ -1,0 +1,10 @@
+shared/.build/
+shared/.swiftpm/
+.swiftpm/
+androidApp/build/
+build/
+.gradle/
+.kotlin/
+**/xcuserdata/
+*.xcuserstate
+.DS_Store

@@ -19,5 +19,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "postik"
+
 include(":androidApp")
-include(":shared")

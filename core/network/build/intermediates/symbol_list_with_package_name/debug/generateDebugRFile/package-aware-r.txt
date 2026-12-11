@@ -1,1 +1,0 @@
-com.postik.core.network

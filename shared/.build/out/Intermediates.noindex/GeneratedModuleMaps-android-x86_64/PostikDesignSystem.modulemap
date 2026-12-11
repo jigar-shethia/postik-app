@@ -1,4 +1,0 @@
-module PostikDesignSystem {
-header "PostikDesignSystem-Swift.h"
-export *
-}

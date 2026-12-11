@@ -1,0 +1,134 @@
+import Foundation
+import PostikDomain
+
+public struct SendOtpUseCase: UseCase {
+    private let repository: any AuthRepository
+
+    public init(repository: any AuthRepository) {
+        self.repository = repository
+    }
+
+    public func execute(_ input: PhoneNumber) async -> AppResult<Int> {
+        guard input.isValidE164 else {
+            return .failure(.validation(message: "Please enter a valid mobile number."))
+        }
+        return await repository.sendOtp(phone: input)
+    }
+}
+
+public struct VerifyOtpInput: Sendable, Equatable {
+    public let phone: PhoneNumber
+    public let otp: OtpCode
+
+    public init(phone: PhoneNumber, otp: OtpCode) {
+        self.phone = phone
+        self.otp = otp
+    }
+}
+
+public struct VerifyOtpUseCase: UseCase {
+    private let repository: any AuthRepository
+
+    public init(repository: any AuthRepository) {
+        self.repository = repository
+    }
+
+    public func execute(_ input: VerifyOtpInput) async -> AppResult<OtpVerificationOutcome> {
+        guard input.phone.isValidE164 else {
+            return .failure(.validation(message: "Invalid phone number."))
+        }
+        guard input.otp.isValid else {
+            return .failure(.validation(message: "Please enter the 6-digit verification code."))
+        }
+        return await repository.verifyOtp(phone: input.phone, otp: input.otp)
+    }
+}
+
+public struct RegisterUserInput: Sendable, Equatable {
+    public let name: String
+    public let email: String?
+
+    public init(name: String, email: String? = nil) {
+        self.name = name
+        self.email = email
+    }
+}
+
+public struct RegisterUserUseCase: UseCase {
+    private let repository: any AuthRepository
+
+    public init(repository: any AuthRepository) {
+        self.repository = repository
+    }
+
+    public func execute(_ input: RegisterUserInput) async -> AppResult<User> {
+        let trimmedName = input.name.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard trimmedName.count >= 2 && trimmedName.count <= 100 else {
+            return .failure(.validation(message: "Name must be between 2 and 100 characters."))
+        }
+
+        let trimmedEmail = input.email?.trimmingCharacters(in: .whitespacesAndNewlines)
+        let normalizedEmail = (trimmedEmail?.isEmpty == true) ? nil : trimmedEmail
+        if let email = normalizedEmail, !Self.isValidEmail(email) {
+            return .failure(.validation(message: "Please enter a valid email address."))
+        }
+
+        return await repository.registerUser(name: trimmedName, email: normalizedEmail)
+    }
+
+    private static func isValidEmail(_ email: String) -> Bool {
+        let parts = email.split(separator: "@", omittingEmptySubsequences: false)
+        guard parts.count == 2, !parts[0].isEmpty, parts[1].contains(".") else {
+            return false
+        }
+        return !parts[1].hasPrefix(".") && !parts[1].hasSuffix(".")
+    }
+}
+
+public struct RefreshTokenUseCase: UseCase {
+    private let repository: any AuthRepository
+
+    public init(repository: any AuthRepository) {
+        self.repository = repository
+    }
+
+    public func execute(_ input: Void = ()) async -> AppResult<AuthSession> {
+        await repository.refreshSession()
+    }
+}
+
+public struct GetCurrentUserUseCase: UseCase {
+    private let repository: any AuthRepository
+
+    public init(repository: any AuthRepository) {
+        self.repository = repository
+    }
+
+    public func execute(_ input: Void = ()) async -> AppResult<User> {
+        await repository.getCurrentUser()
+    }
+}
+
+public struct IsUserLoggedInUseCase: Sendable {
+    private let repository: any AuthRepository
+
+    public init(repository: any AuthRepository) {
+        self.repository = repository
+    }
+
+    public func execute() async -> Bool {
+        await repository.isUserLoggedIn()
+    }
+}
+
+public struct LogoutUseCase: Sendable {
+    private let repository: any AuthRepository
+
+    public init(repository: any AuthRepository) {
+        self.repository = repository
+    }
+
+    public func execute() async {
+        await repository.logout()
+    }
+}
