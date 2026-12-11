@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/PostikStorage-primary.dia",
+    "emit-module-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/PostikStorage-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/PostikStorage-primary-emit-module.dia",
+    "pch" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/PostikStorage-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/PostikStorage-primary.swiftdeps"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikStorage/BridgedTokenStorage.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/BridgedTokenStorage.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/BridgedTokenStorage.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/BridgedTokenStorage.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/BridgedTokenStorage.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/BridgedTokenStorage.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/BridgedTokenStorage.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/BridgedTokenStorage.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/BridgedTokenStorage~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikStorage/KeychainTokenStorage.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/KeychainTokenStorage.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/KeychainTokenStorage.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/KeychainTokenStorage.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/KeychainTokenStorage.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/KeychainTokenStorage.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/KeychainTokenStorage.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/KeychainTokenStorage.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/KeychainTokenStorage~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikStorage/SecureTokenStorage.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/SecureTokenStorage.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/SecureTokenStorage.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/SecureTokenStorage.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/SecureTokenStorage.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/SecureTokenStorage.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/SecureTokenStorage.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/SecureTokenStorage.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikStorage-t.build/Objects-normal/aarch64/SecureTokenStorage~partial.swiftmodule"
+  }
+}

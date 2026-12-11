@@ -1,0 +1,4 @@
+module PostikAndroidJNI {
+header "PostikAndroidJNI-Swift.h"
+export *
+}

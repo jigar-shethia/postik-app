@@ -1,0 +1,4 @@
+module PostikStorage {
+header "PostikStorage-Swift.h"
+export *
+}

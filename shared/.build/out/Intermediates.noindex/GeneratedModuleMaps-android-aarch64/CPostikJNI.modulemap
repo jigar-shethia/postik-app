@@ -1,0 +1,4 @@
+module CPostikJNI {
+umbrella "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/CPostikJNI/include"
+export *
+}

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="incidents">
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 8.7.3 is available: 9.4.1">
+        <fix-replace
+            description="Change to 9.4.1"
+            family="Update versions"
+            oldString="8.7.3"
+            replacement="9.4.1"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Postik/postik-app/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.library than 8.7.3 is available: 9.4.1">
+        <fix-replace
+            description="Change to 9.4.1"
+            family="Update versions"
+            oldString="8.7.3"
+            replacement="9.4.1"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Postik/postik-app/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.android than 2.1.0 is available: 2.4.10">
+        <fix-replace
+            description="Change to 2.4.10"
+            family="Update versions"
+            oldString="2.1.0"
+            replacement="2.4.10"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Postik/postik-app/gradle/libs.versions.toml"
+            line="6"
+            column="10"
+            startOffset="107"
+            endLine="6"
+            endColumn="17"
+            endOffset="114"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.multiplatform than 2.1.0 is available: 2.4.10">
+        <fix-replace
+            description="Change to 2.4.10"
+            family="Update versions"
+            oldString="2.1.0"
+            replacement="2.4.10"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Postik/postik-app/gradle/libs.versions.toml"
+            line="6"
+            column="10"
+            startOffset="107"
+            endLine="6"
+            endColumn="17"
+            endOffset="114"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin:kotlin-test than 2.1.0 is available: 2.4.10">
+        <fix-replace
+            description="Change to 2.4.10"
+            family="Update versions"
+            oldString="2.1.0"
+            replacement="2.4.10"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Postik/postik-app/gradle/libs.versions.toml"
+            line="6"
+            column="10"
+            startOffset="107"
+            endLine="6"
+            endColumn="17"
+            endOffset="114"/>
+    </incident>
+
+</incidents>

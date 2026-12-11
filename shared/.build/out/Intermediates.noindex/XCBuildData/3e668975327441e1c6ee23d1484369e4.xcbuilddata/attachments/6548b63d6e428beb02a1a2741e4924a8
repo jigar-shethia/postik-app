@@ -1,0 +1,4 @@
+module PostikNetwork {
+header "PostikNetwork-Swift.h"
+export *
+}

@@ -1,0 +1,4 @@
+module PostikShared {
+header "PostikShared-Swift.h"
+export *
+}

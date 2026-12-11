@@ -1,0 +1,4 @@
+module PostikDomain {
+header "PostikDomain-Swift.h"
+export *
+}

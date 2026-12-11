@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml:2:13-83
+INJECTED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml:2:13-83
+	package
+		INJECTED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml
+	xmlns:android
+		ADDED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml:2:23-81
+uses-sdk
+INJECTED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml reason: use-sdk injection requested
+INJECTED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml
+INJECTED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml
+	android:targetSdkVersion
+		INJECTED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml
+	android:minSdkVersion
+		INJECTED from /Users/jigarshethia/Documents/Postik/postik-app/core/domain/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6351122329632341190.xml

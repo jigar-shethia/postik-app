@@ -1,0 +1,4 @@
+module PostikAuth {
+header "PostikAuth-Swift.h"
+export *
+}

@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/PostikNetwork-primary.dia",
+    "emit-module-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/PostikNetwork-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/PostikNetwork-primary-emit-module.dia",
+    "pch" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/PostikNetwork-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/PostikNetwork-primary.swiftdeps"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikNetwork/APIClient.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/APIClient.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/APIClient.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/APIClient.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/APIClient.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/APIClient.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/APIClient.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/APIClient.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/APIClient~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikNetwork/AuthenticatedHTTPClient.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/AuthenticatedHTTPClient.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/AuthenticatedHTTPClient.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/AuthenticatedHTTPClient.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/AuthenticatedHTTPClient.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/AuthenticatedHTTPClient.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/AuthenticatedHTTPClient.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/AuthenticatedHTTPClient.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/AuthenticatedHTTPClient~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikNetwork/NetworkConstants.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/NetworkConstants.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/NetworkConstants.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/NetworkConstants.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/NetworkConstants.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/NetworkConstants.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/NetworkConstants.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/NetworkConstants.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug-android-aarch64/PostikNetwork-t.build/Objects-normal/aarch64/NetworkConstants~partial.swiftmodule"
+  }
+}

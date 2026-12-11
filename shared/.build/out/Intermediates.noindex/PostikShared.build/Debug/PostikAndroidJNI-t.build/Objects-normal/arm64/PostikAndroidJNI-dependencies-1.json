@@ -1,0 +1,353 @@
+[
+  {
+    "isFramework" : true,
+    "moduleName" : "Combine",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-2IKSWNPU4FB70.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-141OKFMHIJI0F.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Darwin",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-CUZMKCETK90Z.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Dispatch",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-3KRY4LK66PUZ.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Foundation",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-2V8X5WIDFEDWW.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "IOKit",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-J7D0J5UKKNN3.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-2Q1YL1CEPLYUW.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Observation",
+    "modulePath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/Observation.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "PostikAuth",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/Products\/Debug\/PostikAuth.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "PostikDesignSystem",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/Products\/Debug\/PostikDesignSystem.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "PostikDomain",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/Products\/Debug\/PostikDomain.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "PostikNetwork",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/Products\/Debug\/PostikNetwork.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "PostikShared",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/Products\/Debug\/PostikShared.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "PostikStorage",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/Products\/Debug\/PostikStorage.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Swift",
+    "modulePath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/Swift.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "SwiftOnoneSupport",
+    "modulePath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/SwiftOnoneSupport.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "System",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/System-13ITJ8D7IF0NT.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "XPC",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-3EK9NBA2FBLVW.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float",
+    "modulePath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/_Builtin_float.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Concurrency",
+    "modulePath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/_Concurrency.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-3INLL4QW2JD2C.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-2997BCN3KUE69.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3",
+    "modulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-1R37N7BYHAXB4.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_StringProcessing",
+    "modulePath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/_StringProcessing.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-5NA3UE9ABQ2WGW7B7YIRILTAL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CFNetwork"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-87FK3AZMI54J2SCU37BCPWLDT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-1PTCPS2YTTAFJDYGFBER6YW24.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/Darwin.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-26Z0KDLSNYVEP40RHZWLB3DX6.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Darwin"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-6Z5VVTGD93QDDFZYAHQYI1EAW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DiskArbitration"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/dispatch.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-353A7LN3KQWTSDCDOWC40PJLR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Dispatch"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-BKWVK1WIURMKHKZF7PICDP89H.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Foundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-11A65ERVFAR2PSLFH1G3TWK9C.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinBasic.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-5OMRZLHVMFD6JMWY0FQI4BUZU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MachO"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/ObjectiveC.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-BQ4J6A7939E41TMD6O6O1GNE4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/Security-320MBKF3LPC8R4RSZW6LJB3AA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Security"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-1RFU3QHDVT0FSJZ5HTTUYLUPC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/xpc.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-BUCG7WID4HSWZUN0XSBIV0Y2.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "XPC"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-DY19XEB2TX76VINC1MZYKNIKW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_AvailabilityInternal"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-4E6B7FM7ZOFKWSOS312FNA20F.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-95RTTBLO7XQRJ8AQ5ECPPKCFE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_inttypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-7YUUJK0D7TUGKS3UHZ8DYB8H3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_limits"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-84EZ1TT13EBHHUYCI9O49AQ7E.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdarg"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-D3VDV4XLPOLZB791A4IGBX5F9.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdbool"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-9LKYIZW1TRU0W0E2AGFNBWZJ4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stddef"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-7Y4VVUAFAR4DZ2M9EW9T75XSP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdint"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-VGBKUEMOLO0L8O7R06DAPI84.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-59DKNDL3C8PKJ87VHH6SE8OX1.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation3.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-4RZGYUQ5DSBSFD6MWS32NCHDE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-BA4MSB4XPIXFAZPOS54URLI9A.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_SwiftConcurrencyShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/launch.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/launch-AMTC4JQ8TOEC6MZ13CE68F2V0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "launch"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/libDER\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-AM6UZWU21EUZX3QH8CJVL9T46.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libDER"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/libkern.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-BBIOXTVFL8Y7YQHQYJ6DVLQKK.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libkern"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-4XEE7W6FMPK3Y76QBDVWR8P7C.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_object"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-4ZJTR6X3IS7ADF3M113OFD6OQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_workgroup"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-7ZNCKINH80IDRRCHPEHYRZ19Q.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrauth"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/jigarshethia\/Library\/Developer\/Toolchains\/swift-6.4.3-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-6FQVTTDKHJ7L36G8ZOD76ERLT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrcheck"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/jigarshethia\/Documents\/Postik\/postik-app\/shared\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-1QAUICMXAL5FHTPB2JZ7PXVLP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "sys_types"
+  }
+]

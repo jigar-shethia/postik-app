@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests-primary.dia",
+    "emit-module-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests-primary-emit-module.dia",
+    "pch" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests-primary.swiftdeps"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/test_entry_point.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/test_entry_point.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/test_entry_point.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/test_entry_point~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Tests/PostikSharedTests/AuthFlowTests.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/AuthFlowTests.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/AuthFlowTests.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/AuthFlowTests.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/AuthFlowTests.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/AuthFlowTests.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/AuthFlowTests.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/AuthFlowTests.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/AuthFlowTests~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Tests/PostikSharedTests/PostikSharedTests.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikSharedTests-p.build/Objects-normal/arm64/PostikSharedTests~partial.swiftmodule"
+  }
+}

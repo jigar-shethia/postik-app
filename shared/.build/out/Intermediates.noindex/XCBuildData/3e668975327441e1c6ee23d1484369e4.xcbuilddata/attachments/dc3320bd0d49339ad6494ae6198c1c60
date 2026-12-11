@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/PostikDomain-primary.dia",
+    "emit-module-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/PostikDomain-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/PostikDomain-primary-emit-module.dia",
+    "pch" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/PostikDomain-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/PostikDomain-primary.swiftdeps"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikDomain/AppResult.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/AppResult.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/AppResult.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/AppResult.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/AppResult.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/AppResult.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/AppResult.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/AppResult.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/AppResult~partial.swiftmodule"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikDomain/DomainModels.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/DomainModels.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/DomainModels.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/DomainModels.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/DomainModels.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/DomainModels.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/DomainModels.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/DomainModels.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikDomain-t.build/Objects-normal/arm64/DomainModels~partial.swiftmodule"
+  }
+}

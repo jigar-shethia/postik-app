@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikAndroidJNI-primary.dia",
+    "emit-module-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikAndroidJNI-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikAndroidJNI-primary-emit-module.dia",
+    "pch" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikAndroidJNI-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikAndroidJNI-primary.swiftdeps"
+  },
+  "/Users/jigarshethia/Documents/Postik/postik-app/shared/Sources/PostikAndroidJNI/PostikJNI.swift" : {
+    "const-values" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikJNI.swiftconstvalues",
+    "dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikJNI.d",
+    "diagnostics" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikJNI.dia",
+    "index-unit-output-path" : "/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikJNI.o",
+    "llvm-bc" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikJNI.bc",
+    "object" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikJNI.o",
+    "swift-dependencies" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikJNI.swiftdeps",
+    "swiftmodule" : "/Users/jigarshethia/Documents/Postik/postik-app/shared/.build/out/Intermediates.noindex/PostikShared.build/Debug/PostikAndroidJNI-t.build/Objects-normal/arm64/PostikJNI~partial.swiftmodule"
+  }
+}
