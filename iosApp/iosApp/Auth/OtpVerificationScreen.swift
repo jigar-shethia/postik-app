@@ -1,6 +1,8 @@
 import SwiftUI
 import PostikShared
 
+/// 6-digit OTP verification screen (`3.0b Screen — OTP Verification`).
+/// Drives the 1-second resend cooldown timer, custom numeric keypad, and auto-submit via `OtpStore`.
 struct OtpVerificationScreen: View {
     @EnvironmentObject private var coordinator: AppCoordinator
     @Environment(\.dismiss) private var dismiss

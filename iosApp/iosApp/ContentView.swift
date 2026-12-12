@@ -1,6 +1,8 @@
 import SwiftUI
 import PostikShared
 
+/// Root SwiftUI shell switching between Splash, Auth (`NavigationStack`), and Home screens
+/// based on `AppCoordinator.currentRoute`.
 struct ContentView: View {
     @StateObject private var coordinator = AppCoordinator()
 

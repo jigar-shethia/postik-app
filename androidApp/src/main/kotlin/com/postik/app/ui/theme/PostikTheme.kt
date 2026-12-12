@@ -16,6 +16,9 @@ import androidx.compose.ui.unit.sp
 import com.postik.app.swiftbridge.DesignTokensSnapshot
 import com.postik.app.swiftbridge.PostikSwiftBridge
 
+/**
+ * Compose color palette populated dynamically from the shared Swift `PostikDesignSystem` tokens.
+ */
 class PostikPalette(tokens: DesignTokensSnapshot) {
     val primary = Color(tokens.primaryArgb)
     val primaryVariant = Color(tokens.primaryVariantArgb)
@@ -32,6 +35,9 @@ class PostikPalette(tokens: DesignTokensSnapshot) {
     val primaryGlow = Color(tokens.primaryGlowArgb)
 }
 
+/**
+ * Lazily caches the color palette fetched over JNI from Swift.
+ */
 object PostikColors {
     val palette: PostikPalette by lazy {
         PostikPalette(PostikSwiftBridge.designTokens())

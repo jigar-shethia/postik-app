@@ -1,6 +1,8 @@
 import SwiftUI
 import PostikShared
 
+/// New-user profile onboarding screen reached when OTP verification returns `isNewUser = true`.
+/// Validates full name and optional email via `RegisterStore` before transitioning to Home.
 struct RegisterScreen: View {
     @EnvironmentObject private var coordinator: AppCoordinator
 
@@ -98,6 +100,8 @@ struct RegisterScreen: View {
     }
 }
 
+/// Authenticated landing screen that fetches the active user profile via `GetCurrentUserUseCase`
+/// (exercising Bearer auth and automatic `401` token refresh) and provides Sign Out.
 struct HomeScreen: View {
     @EnvironmentObject private var coordinator: AppCoordinator
 

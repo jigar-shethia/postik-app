@@ -24,6 +24,9 @@ import com.postik.app.ui.theme.PostikColors
 import com.postik.app.ui.theme.PostikTheme
 import kotlinx.coroutines.flow.collectLatest
 
+/**
+ * Type-safe UI routes for the Android authentication and home flow.
+ */
 sealed interface AndroidRoute {
     data object Splash : AndroidRoute
     data object Login : AndroidRoute
@@ -32,6 +35,9 @@ sealed interface AndroidRoute {
     data object Home : AndroidRoute
 }
 
+/**
+ * Single-activity Jetpack Compose host that initializes `PostikSwiftBridge` and renders `PostikAppRoot`.
+ */
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

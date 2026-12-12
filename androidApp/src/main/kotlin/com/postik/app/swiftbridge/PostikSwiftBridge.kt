@@ -23,6 +23,9 @@ interface PostikStorageCallback {
     fun onSessionExpired()
 }
 
+/**
+ * Color token ARGB values deserialized from Swift `PostikDesignTokensSnapshot`.
+ */
 data class DesignTokensSnapshot(
     val primaryArgb: Long,
     val primaryVariantArgb: Long,
@@ -39,6 +42,9 @@ data class DesignTokensSnapshot(
     val primaryGlowArgb: Long
 )
 
+/**
+ * Mirror of Swift `LoginState` rendered by `LoginScreen`.
+ */
 data class LoginUiState(
     val phone: String = "",
     val countryCode: String = "+1",
@@ -54,13 +60,22 @@ data class LoginUiState(
         }
 }
 
+/**
+ * One-off navigation or error side effects emitted by Swift `LoginStore`.
+ */
 sealed interface LoginEffect {
     data class NavigateToOtp(val phone: String, val retryInSeconds: Int) : LoginEffect
     data class ShowError(val message: String) : LoginEffect
 }
 
+/**
+ * Result of a Login event dispatch containing updated state and emitted effects.
+ */
 data class LoginTransition(val state: LoginUiState, val effects: List<LoginEffect>)
 
+/**
+ * Mirror of Swift `OtpState` rendered by `OtpVerificationScreen`.
+ */
 data class OtpUiState(
     val phone: String,
     val digits: List<String> = List(6) { "" },
@@ -81,6 +96,9 @@ data class OtpUiState(
         get() = remainingSeconds <= 0 && !isLoading
 }
 
+/**
+ * One-off navigation or error side effects emitted by Swift `OtpStore`.
+ */
 sealed interface OtpEffect {
     data object NavigateToHome : OtpEffect
     data object NavigateToRegister : OtpEffect
@@ -88,9 +106,19 @@ sealed interface OtpEffect {
     data class ShowError(val message: String) : OtpEffect
 }
 
+/**
+ * Initial OTP session ID + state returned by Swift when opening the verification screen.
+ */
 data class OtpStartResult(val sessionId: String, val state: OtpUiState)
+
+/**
+ * Result of an OTP event dispatch containing updated state and emitted effects.
+ */
 data class OtpTransition(val state: OtpUiState, val effects: List<OtpEffect>)
 
+/**
+ * Mirror of Swift `RegisterState` rendered by `RegisterScreen`.
+ */
 data class RegisterUiState(
     val name: String = "",
     val email: String = "",
@@ -101,13 +129,22 @@ data class RegisterUiState(
         get() = !isLoading && name.trim().length >= 2
 }
 
+/**
+ * One-off navigation or error side effects emitted by Swift `RegisterStore`.
+ */
 sealed interface RegisterEffect {
     data class NavigateToHome(val user: UserProfile) : RegisterEffect
     data class ShowError(val message: String) : RegisterEffect
 }
 
+/**
+ * Result of a Register event dispatch containing updated state and emitted effects.
+ */
 data class RegisterTransition(val state: RegisterUiState, val effects: List<RegisterEffect>)
 
+/**
+ * Authenticated user profile model returned from Swift (`User`).
+ */
 data class UserProfile(
     val id: String,
     val phone: String,
@@ -115,6 +152,9 @@ data class UserProfile(
     val email: String?
 )
 
+/**
+ * Result wrapper for fetching the current user profile from Swift `/auth/me`.
+ */
 data class UserFetchResult(
     val user: UserProfile?,
     val errorMessage: String?

@@ -1,6 +1,7 @@
 import Foundation
 import PostikDomain
 
+/// Result of dispatching an event to a store: the updated immutable state plus any one-off side effects.
 public struct StoreTransition<State: Sendable & Codable & Equatable, Effect: Sendable & Codable & Equatable>: Sendable, Codable, Equatable {
     public let state: State
     public let effects: [Effect]
@@ -13,6 +14,7 @@ public struct StoreTransition<State: Sendable & Codable & Equatable, Effect: Sen
 
 // MARK: - Login Store
 
+/// Immutable UI state for the Login screen (phone entry, selected country code, loading, and errors).
 public struct LoginState: Sendable, Codable, Equatable {
     public var phone: String
     public var countryCode: String
@@ -40,6 +42,7 @@ public struct LoginState: Sendable, Codable, Equatable {
     }
 }
 
+/// User intents sent from the Login UI to `LoginStore`.
 public enum LoginEvent: Sendable, Codable, Equatable {
     case phoneChanged(String)
     case countrySelected(String)
@@ -47,11 +50,13 @@ public enum LoginEvent: Sendable, Codable, Equatable {
     case dismissError
 }
 
+/// One-off navigation or alert effects emitted by `LoginStore`.
 public enum LoginEffect: Sendable, Codable, Equatable {
     case navigateToOtp(phone: String, retryInSeconds: Int)
     case showError(String)
 }
 
+/// Actor managing Login screen validation, OTP dispatch via `SendOtpUseCase`, and navigation effects.
 public actor LoginStore {
     private let sendOtpUseCase: SendOtpUseCase
     public private(set) var state: LoginState
@@ -117,6 +122,7 @@ public actor LoginStore {
 
 // MARK: - OTP Verification Store
 
+/// Immutable UI state for the OTP Verification screen (6-digit boxes, cooldown timer, loading, and errors).
 public struct OtpState: Sendable, Codable, Equatable {
     public let phone: String
     public var digits: [String]
@@ -155,6 +161,7 @@ public struct OtpState: Sendable, Codable, Equatable {
     }
 }
 
+/// User intents sent from the OTP keypad and verification UI to `OtpStore`.
 public enum OtpEvent: Sendable, Codable, Equatable {
     case digitPressed(String)
     case backspacePressed
@@ -165,6 +172,7 @@ public enum OtpEvent: Sendable, Codable, Equatable {
     case dismissError
 }
 
+/// One-off navigation or alert effects emitted by `OtpStore` (routes existing users Home, new users to Register).
 public enum OtpEffect: Sendable, Codable, Equatable {
     case navigateToHome
     case navigateToRegister
@@ -172,6 +180,7 @@ public enum OtpEffect: Sendable, Codable, Equatable {
     case showError(String)
 }
 
+/// Actor managing 6-digit OTP entry, automatic submit on the 6th digit, resend cooldown, and OTP verification.
 public actor OtpStore {
     private let sendOtpUseCase: SendOtpUseCase
     private let verifyOtpUseCase: VerifyOtpUseCase
@@ -319,6 +328,7 @@ public actor OtpStore {
 
 // MARK: - Registration Store
 
+/// Immutable UI state for the New-User Registration screen (name, optional email, loading, and errors).
 public struct RegisterState: Sendable, Codable, Equatable {
     public var name: String
     public var email: String
@@ -342,6 +352,7 @@ public struct RegisterState: Sendable, Codable, Equatable {
     }
 }
 
+/// User intents sent from the Registration screen to `RegisterStore`.
 public enum RegisterEvent: Sendable, Codable, Equatable {
     case nameChanged(String)
     case emailChanged(String)
@@ -349,11 +360,13 @@ public enum RegisterEvent: Sendable, Codable, Equatable {
     case dismissError
 }
 
+/// One-off navigation or alert effects emitted by `RegisterStore`.
 public enum RegisterEffect: Sendable, Codable, Equatable {
     case navigateToHome(User)
     case showError(String)
 }
 
+/// Actor managing new-user profile validation and account creation via `RegisterUserUseCase`.
 public actor RegisterStore {
     private let registerUserUseCase: RegisterUserUseCase
     public private(set) var state: RegisterState
