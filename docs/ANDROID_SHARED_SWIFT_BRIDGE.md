@@ -2,6 +2,8 @@
 
 Because Android apps run **Kotlin** on the JVM/ART runtime while Postik's shared business logic, networking, and design tokens live in **Swift**, Android cannot import Swift modules directly the way iOS (`iosApp`) does. Instead, the shared Swift code is compiled into a native library (`.so`) and called from Kotlin over **JNI (Java Native Interface)** using JSON messages.
 
+> Animated walkthrough video: [android-swift-bridge-explainer.mp4](android-swift-bridge-explainer.mp4)
+
 ```text
 Compose UI (AuthScreens.kt / PostikTheme.kt)
     │ calls Kotlin suspend functions on Dispatchers.IO
