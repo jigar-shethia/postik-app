@@ -2,6 +2,7 @@ import Foundation
 import PostikDomain
 import PostikNetwork
 
+/// Remote data-source contract defining all HTTP calls to `/api/v1/auth/*` endpoints.
 public protocol AuthRemoteDataSource: Sendable {
     func sendOtp(phone: String) async -> AppResult<SendOtpResponseDto>
     func verifyOtp(phone: String, otp: String) async -> AppResult<VerifyOtpResponseDto>
@@ -10,6 +11,7 @@ public protocol AuthRemoteDataSource: Sendable {
     func getCurrentUser() async -> AppResult<UserDto>
 }
 
+/// Default `HTTPClient`-backed implementation of `AuthRemoteDataSource`.
 public final class DefaultAuthRemoteDataSource: AuthRemoteDataSource {
     private let httpClient: any HTTPClient
     private let deviceId: String?

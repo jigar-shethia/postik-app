@@ -56,6 +56,9 @@ import com.postik.app.ui.theme.PostikColors
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
+/**
+ * Phone-first Login screen (`3.0 Screen — Login`) forwarding events to Swift `LoginStore` via `PostikSwiftBridge`.
+ */
 @Composable
 fun LoginScreen(
     sessionExpiredBanner: String?,
@@ -181,6 +184,9 @@ fun LoginScreen(
     }
 }
 
+/**
+ * 6-digit OTP Verification screen (`3.0b Screen — OTP Verification`) driving the 1s timer and keypad via Swift `OtpStore`.
+ */
 @Composable
 fun OtpVerificationScreen(
     phone: String,
@@ -395,6 +401,9 @@ fun OtpVerificationScreen(
     }
 }
 
+/**
+ * New-user profile onboarding screen collecting full name and optional email via Swift `RegisterStore`.
+ */
 @Composable
 fun RegisterScreen(
     onNavigateToHome: () -> Unit
@@ -512,6 +521,9 @@ private fun PostikInputBox(
     }
 }
 
+/**
+ * Authenticated landing screen loading the current user profile from Swift `/auth/me` and exposing Sign Out.
+ */
 @Composable
 fun HomeScreen(
     onLoggedOut: () -> Unit

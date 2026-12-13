@@ -3,6 +3,9 @@ import Foundation
 import PostikShared
 import UIKit
 
+/// Root navigation and dependency coordinator for iOS.
+/// Owns `PostikContainer`, resolves initial startup routing, manages the `NavigationStack` path,
+/// and resets back to Login whenever `sessionExpiredStream()` emits.
 @MainActor
 final class AppCoordinator: ObservableObject {
     let container: PostikContainer
@@ -28,14 +31,14 @@ final class AppCoordinator: ObservableObject {
     }
 
     private static func resolveBaseURL() -> String {
+        #if targetEnvironment(simulator)
+        return NetworkConstants.Environment.iosSimulatorLocal.baseURLString
+        #else
         if let configured = Bundle.main.object(forInfoDictionaryKey: "POSTIK_API_BASE_URL") as? String,
            !configured.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
            !configured.hasPrefix("$(") {
             return configured
         }
-        #if targetEnvironment(simulator)
-        return NetworkConstants.Environment.iosSimulatorLocal.baseURLString
-        #else
         print("[Postik] Running on physical iOS device without POSTIK_API_BASE_URL set in Info.plist; defaulting to localhost which points to the device itself. Set POSTIK_API_BASE_URL to http://<YOUR_MAC_LAN_IP>:8000/api/v1.")
         return NetworkConstants.Environment.iosSimulatorLocal.baseURLString
         #endif

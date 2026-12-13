@@ -2,6 +2,7 @@ import Foundation
 import PostikDomain
 import PostikStorage
 
+/// Coordinates `AuthRemoteDataSource` network requests and `SecureTokenStorage` persistence, mapping DTOs to domain models.
 public final class AuthRepositoryImpl: AuthRepository {
     private let remoteDataSource: any AuthRemoteDataSource
     private let tokenStorage: any SecureTokenStorage

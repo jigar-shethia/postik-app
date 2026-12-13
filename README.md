@@ -45,3 +45,8 @@ Build the iOS app for Simulator:
 ```sh
 xcodebuild -project iosApp/iosApp.xcodeproj -scheme iosApp -destination "generic/platform=iOS Simulator" CODE_SIGNING_ALLOWED=NO build
 ```
+
+## Documentation
+
+- [How Android Uses the Shared Swift Core](docs/ANDROID_SHARED_SWIFT_BRIDGE.md)
+- [Swift Auth & Login Stories](docs/SWIFT_AUTH_AND_LOGIN_STORIES.md)

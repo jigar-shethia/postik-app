@@ -58,11 +58,17 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.postik.app.ui.theme.PostikColors
 
+/**
+ * Vector icon variants displayed inside `HeroBadge` on Login and OTP screens.
+ */
 enum class HeroBadgeIcon {
     DELIVERY_BIKE,
     LOCK
 }
 
+/**
+ * Circular soft mint badge with subtle shadow used at the top of auth screens.
+ */
 @Composable
 fun HeroBadge(
     modifier: Modifier = Modifier,
@@ -136,6 +142,9 @@ fun HeroBadge(
     }
 }
 
+/**
+ * Pill-shaped forest green primary CTA button supporting disabled and loading spinner states.
+ */
 @Composable
 fun AppButton(
     text: String,
@@ -184,6 +193,9 @@ fun AppButton(
     }
 }
 
+/**
+ * Elevated white rounded card containing the country code dropdown, divider, and numeric phone field.
+ */
 @Composable
 fun PhoneInputField(
     phoneNumber: String,
@@ -295,6 +307,9 @@ fun PhoneInputField(
     }
 }
 
+/**
+ * 6-digit OTP box matrix with elevated white active/filled boxes, blinking cursor, and muted upcoming boxes.
+ */
 @Composable
 fun PinCodeInput(
     digits: List<String>,
@@ -377,6 +392,9 @@ fun PinCodeInput(
     }
 }
 
+/**
+ * Custom 3x4 numeric keypad (`1–9`, `0`, `⌫`) rendered as elevated white rounded key cards with haptics.
+ */
 @Composable
 fun KeypadGrid(
     onDigitClick: (String) -> Unit,

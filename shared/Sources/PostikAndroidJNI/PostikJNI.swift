@@ -5,6 +5,7 @@ import PostikShared
 import CPostikJNI
 import Dispatch
 
+/// Bridges Swift `TokenStorageBackend` calls back into Android's `PostikStorageCallback` over JNI.
 private struct AndroidTokenStorageBackend: TokenStorageBackend {
     func saveTokens(accessToken: String, refreshToken: String) {
         accessToken.withCString { accessPtr in
@@ -43,10 +44,12 @@ private struct AndroidTokenStorageBackend: TokenStorageBackend {
     }
 }
 
+/// Thread-safe holder used by `runBlocking` to pass async Task results across `DispatchSemaphore`.
 private final class Box<T>: @unchecked Sendable {
     var value: T?
 }
 
+/// Bridges Swift `async` store/use-case calls onto synchronous JNI calls (invoked by Kotlin on `Dispatchers.IO`).
 private func runBlocking<T: Sendable>(_ operation: @escaping @Sendable () async -> T) -> T {
     let semaphore = DispatchSemaphore(value: 0)
     let box = Box<T>()
@@ -58,6 +61,7 @@ private func runBlocking<T: Sendable>(_ operation: @escaping @Sendable () async 
     return box.value!
 }
 
+/// Holds the active `PostikContainer` and UDF stores (`LoginStore`, `OtpStore` sessions, `RegisterStore`) for Android JNI calls.
 private actor BridgeSessionRegistry {
     static let shared = BridgeSessionRegistry()
 
@@ -139,11 +143,13 @@ private actor BridgeSessionRegistry {
     }
 }
 
+/// JSON response returned to Android when starting an OTP verification session.
 private struct OtpStartResponse: Codable, Sendable {
     let sessionId: String
     let state: OtpState
 }
 
+/// JSON response returned to Android when fetching the current user profile.
 private struct UserFetchResponse: Codable, Sendable {
     let user: User?
     let errorMessage: String?

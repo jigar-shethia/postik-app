@@ -5,6 +5,7 @@ import PostikDomain
 import FoundationNetworking
 #endif
 
+/// Supported HTTP request methods used by `APIRequest`.
 public enum HTTPMethod: String, Sendable {
     case get = "GET"
     case post = "POST"
@@ -13,12 +14,14 @@ public enum HTTPMethod: String, Sendable {
     case delete = "DELETE"
 }
 
+/// Specifies which stored credential (if any) should be attached as a Bearer token.
 public enum AuthRequirement: Sendable, Equatable {
     case none
     case accessToken
     case registrationToken
 }
 
+/// Immutable description of an outgoing API request before transport execution.
 public struct APIRequest: Sendable {
     public let path: String
     public let method: HTTPMethod
@@ -53,6 +56,7 @@ public struct APIRequest: Sendable {
     }
 }
 
+/// Raw HTTP response containing status code and response body bytes.
 public struct HTTPResponse: Sendable {
     public let statusCode: Int
     public let data: Data
@@ -63,10 +67,12 @@ public struct HTTPResponse: Sendable {
     }
 }
 
+/// Abstraction over HTTP transport so production code uses `URLSession` and tests can inject mocks.
 public protocol HTTPClient: Sendable {
     func send(_ request: APIRequest) async -> AppResult<HTTPResponse>
 }
 
+/// Factory for JSON encoders/decoders configured for FastAPI's `snake_case` payloads.
 public enum JSONCoders {
     public static func makeDecoder() -> JSONDecoder {
         let decoder = JSONDecoder()

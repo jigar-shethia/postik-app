@@ -92,6 +92,7 @@ public actor KeychainTokenStorage: SecureTokenStorage {
     }
 }
 
+/// Errors returned when Apple Keychain operations fail.
 public enum KeychainStorageError: Error, Sendable {
     case unhandledStatus(OSStatus)
 }

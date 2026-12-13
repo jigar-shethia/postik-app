@@ -1,6 +1,7 @@
 import Foundation
 import PostikDomain
 
+/// Validates an E.164 phone number and requests an OTP verification SMS via `AuthRepository`.
 public struct SendOtpUseCase: UseCase {
     private let repository: any AuthRepository
 
@@ -16,6 +17,7 @@ public struct SendOtpUseCase: UseCase {
     }
 }
 
+/// Input bundle for `VerifyOtpUseCase` combining phone number and 6-digit OTP code.
 public struct VerifyOtpInput: Sendable, Equatable {
     public let phone: PhoneNumber
     public let otp: OtpCode
@@ -26,6 +28,7 @@ public struct VerifyOtpInput: Sendable, Equatable {
     }
 }
 
+/// Validates phone + 6-digit OTP and verifies them with the backend, persisting returned tokens.
 public struct VerifyOtpUseCase: UseCase {
     private let repository: any AuthRepository
 
@@ -44,6 +47,7 @@ public struct VerifyOtpUseCase: UseCase {
     }
 }
 
+/// Input bundle for `RegisterUserUseCase` containing profile name and optional email.
 public struct RegisterUserInput: Sendable, Equatable {
     public let name: String
     public let email: String?
@@ -54,6 +58,7 @@ public struct RegisterUserInput: Sendable, Equatable {
     }
 }
 
+/// Sanitizes and validates profile fields (name 2–100 chars, optional email) before registering a new user.
 public struct RegisterUserUseCase: UseCase {
     private let repository: any AuthRepository
 
@@ -85,6 +90,7 @@ public struct RegisterUserUseCase: UseCase {
     }
 }
 
+/// Exchanges the stored refresh token for a fresh access/refresh token pair.
 public struct RefreshTokenUseCase: UseCase {
     private let repository: any AuthRepository
 
@@ -97,6 +103,7 @@ public struct RefreshTokenUseCase: UseCase {
     }
 }
 
+/// Fetches the currently authenticated user's profile from `/auth/me`.
 public struct GetCurrentUserUseCase: UseCase {
     private let repository: any AuthRepository
 
@@ -109,6 +116,7 @@ public struct GetCurrentUserUseCase: UseCase {
     }
 }
 
+/// Checks whether valid access and refresh tokens are currently stored locally.
 public struct IsUserLoggedInUseCase: Sendable {
     private let repository: any AuthRepository
 
@@ -121,6 +129,7 @@ public struct IsUserLoggedInUseCase: Sendable {
     }
 }
 
+/// Clears all locally persisted authentication and registration tokens on sign-out.
 public struct LogoutUseCase: Sendable {
     private let repository: any AuthRepository
 

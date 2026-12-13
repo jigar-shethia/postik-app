@@ -20,6 +20,7 @@ public enum PostikMetrics {
     public static let keypadRowSpacing: Double = 10
 }
 
+/// Represents a selectable international dialing code option in the phone input dropdown.
 public struct CountryDialCode: Sendable, Equatable, Codable, Identifiable {
     public let code: String
     public let label: String

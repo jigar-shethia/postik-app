@@ -1,6 +1,8 @@
 import SwiftUI
 import PostikShared
 
+/// Phone-first Login screen (`3.0 Screen — Login`).
+/// Sends phone input events to the shared Swift `LoginStore` and navigates to OTP on success.
 struct LoginScreen: View {
     @EnvironmentObject private var coordinator: AppCoordinator
 
